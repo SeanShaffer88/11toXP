@@ -61,6 +61,13 @@ After a forced interruption, the native taskbar can stay behind the desktop even
 
 If you use the XP-only layout, an OS build change may leave both taskbars visible until **Repair** verifies auto-hide on the new build. The app uses Windows taskbar APIs and per-user settings. It makes no network requests. The bundled runtime can extract native libraries to the .NET temporary bundle cache at launch.
 
+For local scripts and AI, run `11toXP.exe --status` with standard output redirected.
+It prints the saved recovery phase and whether a taskbar or wallpaper rollback
+is pending. It does not start the app, apply a theme, or read your screen. It
+reports the saved record, not whether the theme is visible. To inspect a test
+record instead, use `--status --state-dir FOLDER`. A bad record returns exit code 1
+without changing it. Use `--restore --dry-run` to list which components have saved recovery records without changing Windows. It does not guarantee those components can be restored.
+
 ## Build And Verify
 
 Use the .NET 10 SDK on Windows. The x64 bundle requires Windows 11 and no separate runtime installation. Run the following from the source directory in PowerShell.
