@@ -2,9 +2,9 @@
 
 11toXP gives your Windows 11 desktop the Windows XP Luna look, with an XP-style taskbar, Start menu, and optional file browser. One executable contains the app, its artwork, and the .NET runtime.
 
-**Stable release v0.4.0** for Windows 11 x64.
+**Stable release v0.4.1** for Windows 11 x64.
 
-[Download the portable ZIP](https://github.com/SeanShaffer88/11toXP/releases/download/v0.4.0/11toXP-v0.4.0-win-x64.zip) · [Release notes and SHA-256 checksum](https://github.com/SeanShaffer88/11toXP/releases/tag/v0.4.0)
+[Download the portable ZIP](https://github.com/SeanShaffer88/11toXP/releases/download/v0.4.1/11toXP-v0.4.1-win-x64.zip) · [Release notes and SHA-256 checksum](https://github.com/SeanShaffer88/11toXP/releases/tag/v0.4.1)
 
 ![11toXP control window showing the Luna palettes, appearance options, and recovery controls](docs/images/11toXP-v0.4.0-control-window.png)
 
