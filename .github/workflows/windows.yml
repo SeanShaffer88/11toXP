@@ -30,3 +30,4 @@ jobs:
           }
           $check = Start-Process -FilePath $files[0].FullName -ArgumentList '--self-test' -Wait -PassThru
           if ($check.ExitCode -ne 0) { throw "Lifecycle self-test failed with exit code $($check.ExitCode)." }
+          ./tests/Test-CliStatus.ps1 -Executable $files[0].FullName

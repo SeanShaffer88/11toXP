@@ -2,6 +2,7 @@ using System.IO;
 using System.Security.Principal;
 using System.Windows;
 using LunaDesktop.Browser;
+using LunaDesktop.Diagnostics;
 using LunaDesktop.Shell;
 using LunaDesktop.State;
 using Microsoft.Win32;
@@ -33,6 +34,16 @@ public partial class App : Application
         {
             MessageBox.Show("11toXP requires Windows 11.", "11toXP", MessageBoxButton.OK, MessageBoxImage.Information);
             Shutdown(2);
+            return;
+        }
+        if (e.Args is ["--status"] or ["--status", "--state-dir", _])
+        {
+            Shutdown(CliStatus.Run(e.Args.Length == 3 ? e.Args[2] : null));
+            return;
+        }
+        if (e.Args is ["--restore", "--dry-run"] or ["--restore", "--dry-run", "--state-dir", _])
+        {
+            Shutdown(CliStatus.Run(e.Args.Length == 4 ? e.Args[3] : null, restorePreview: true));
             return;
         }
         if (e.Args is ["--preview"])
