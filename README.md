@@ -2,33 +2,13 @@
 
 Give Windows 11 a Windows XP-style taskbar and Start menu. Try the layout before keeping it.
 
+**On this page:** [Start here](#start-here) · [Screenshots](#screenshots) · [Guide](#help-and-reference)
+
+## Start here
+
 Download the portable ZIP, extract the whole folder, and run the app on Windows 11 x64. The wallpaper is optional.
 
 [Downloads](https://github.com/SeanShaffer88/11toXP/releases)
-
-<details>
-<summary>Full guide and reference</summary>
-
-11toXP gives your Windows 11 desktop the Windows XP Luna look, with an XP-style taskbar, Start menu, and optional file browser. One executable contains the app, its artwork, and the .NET runtime.
-
-**Stable release v0.4.1** for Windows 11 x64.
-
-[Download the portable ZIP](https://github.com/SeanShaffer88/11toXP/releases/download/v0.4.1/11toXP-v0.4.1-win-x64.zip) · [Release notes and SHA-256 checksum](https://github.com/SeanShaffer88/11toXP/releases/tag/v0.4.1)
-
-![11toXP control window showing the Luna palettes, appearance options, and recovery controls](docs/images/11toXP-v0.4.0-control-window.png)
-
-*The v0.4.0 control window running in preview mode.*
-
-![Live notification icons beside the XP clock on the blue Luna taskbar](docs/images/11toXP-v0.4.0-luna-tray-preview.png)
-
-*Close-up of the XP taskbar during the 15-second preview. The notification icons sit directly on the blue Luna background.*
-
-## What's new in v0.4.0
-
-- Use **Start Menu Pins** to add and reorder local Windows shortcuts above **All Programs**. Choose **Apply** or **Repair** to preview and save the order.
-- With **Keep Windows tray visible** on a single display, live tray icons appear over the Luna background during the countdown and after applying when Windows exposes them. The native tray below handles clicks and menus.
-- Right-click a task button for **Restore**, **Minimize**, **Maximize**, or **Close**. For grouped windows, choose the window by title.
-- Use **Appearance Profiles** to save, load, or delete named appearance presets. Loading stages the controls for **Apply** or **Repair**. The normal layout countdown applies, and wallpaper and sign-in stay under their own controls.
 
 ## Run
 
@@ -48,6 +28,38 @@ Choose **Luna Blue**, **Luna Silver**, or **Luna Olive Green**. The taskbar and 
 **Show Windows Taskbar** in the XP Start menu pauses the XP taskbar and restores the Windows taskbar's original auto-hide setting. Select **Repair** to resume the XP taskbar. If Windows ignores the auto-hide request, both bars may be visible. The Windows key still opens the Windows Start menu.
 
 11toXP styles the built-in desktop icons for This PC, Documents, Network, and Recycle Bin if already visible. It uses original assets for those icons and four pointer roles, plus five original sounds for six supported events. High contrast, custom pointer sizes, and muted sound events can limit these changes. Windows Settings, native Explorer, individual app frames, system flyouts, and protected Windows screens retain their native appearance.
+
+## Screenshots
+
+![Windows 11 with the Luna taskbar preview](docs/images/11toXP-v0.4.0-luna-tray-preview.png)
+
+Captured in 0.4.0.
+
+<details>
+<summary>More screenshots</summary>
+
+![11toXP: 11toXP v0.4.0 control window](docs/images/11toXP-v0.4.0-control-window.png)
+
+</details>
+
+## Help and reference
+
+<details>
+<summary>Usage and troubleshooting</summary>
+
+11toXP gives your Windows 11 desktop the Windows XP Luna look, with an XP-style taskbar, Start menu, and optional file browser. One executable contains the app, its artwork, and the .NET runtime.
+
+**Stable release v0.4.1** for Windows 11 x64.
+
+[Download the portable ZIP](https://github.com/SeanShaffer88/11toXP/releases/download/v0.4.1/11toXP-v0.4.1-win-x64.zip) · [Release notes and SHA-256 checksum](https://github.com/SeanShaffer88/11toXP/releases/tag/v0.4.1)
+
+![11toXP control window showing the Luna palettes, appearance options, and recovery controls](docs/images/11toXP-v0.4.0-control-window.png)
+
+*The v0.4.0 control window running in preview mode.*
+
+![Live notification icons beside the XP clock on the blue Luna taskbar](docs/images/11toXP-v0.4.0-luna-tray-preview.png)
+
+*Close-up of the XP taskbar during the 15-second preview. The notification icons sit directly on the blue Luna background.*
 
 ## Taskbar and appearance options
 
@@ -76,6 +88,23 @@ is pending. It does not start the app, apply a theme, or read your screen. It
 reports the saved record, not whether the theme is visible. To inspect a test
 record instead, use `--status --state-dir FOLDER`. A bad record returns exit code 1
 without changing it. Use `--restore --dry-run` to list which components have saved recovery records without changing Windows. It does not guarantee those components can be restored.
+
+</details>
+
+<details>
+<summary>Versions and roadmap</summary>
+
+## What's new in v0.4.0
+
+- Use **Start Menu Pins** to add and reorder local Windows shortcuts above **All Programs**. Choose **Apply** or **Repair** to preview and save the order.
+- With **Keep Windows tray visible** on a single display, live tray icons appear over the Luna background during the countdown and after applying when Windows exposes them. The native tray below handles clicks and menus.
+- Right-click a task button for **Restore**, **Minimize**, **Maximize**, or **Close**. For grouped windows, choose the window by title.
+- Use **Appearance Profiles** to save, load, or delete named appearance presets. Loading stages the controls for **Apply** or **Repair**. The normal layout countdown applies, and wallpaper and sign-in stay under their own controls.
+
+</details>
+
+<details>
+<summary>Build, tests and automation</summary>
 
 ## Build And Verify
 
