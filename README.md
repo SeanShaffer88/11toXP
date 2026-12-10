@@ -1,5 +1,14 @@
 # 11toXP
 
+Give Windows 11 a Windows XP-style taskbar and Start menu. Try the layout before keeping it.
+
+Download the portable ZIP, extract the whole folder, and run the app on Windows 11 x64. The wallpaper is optional.
+
+[Downloads](https://github.com/SeanShaffer88/11toXP/releases)
+
+<details>
+<summary>Full guide and reference</summary>
+
 11toXP gives your Windows 11 desktop the Windows XP Luna look, with an XP-style taskbar, Start menu, and optional file browser. One executable contains the app, its artwork, and the .NET runtime.
 
 **Stable release v0.4.1** for Windows 11 x64.
@@ -84,3 +93,5 @@ if ($check.ExitCode -ne 0) { exit $check.ExitCode }
 Live checks on Windows 11 x64 covered Start menu pin order and launch, profile persistence and staging, tray mirroring before and after **Keep**, layout rollback, and window commands for single and grouped taskbar buttons. The v0.4.0 checks confirmed that wallpaper stays unchanged with **Change Wallpaper** off. Applying a selected picture, opting out, and restoring the original picture were verified on v0.3.0. Live sign-out and sign-in and mixed-DPI display transitions were skipped.
 
 Project source uses the MIT license. The self-contained executable redistributes the .NET Windows Desktop runtime under its own license and notices. [Microsoft runtime licensing](https://github.com/dotnet/core/blob/main/license-information-windows.md)
+
+</details>
